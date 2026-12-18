@@ -1,12 +1,12 @@
-{% set version = "30.2026.2600" %}
+{% set version = "30.2026.4400" %}
 
 package:
   name: lsst-utils
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/l/lsst-utils/lsst_utils-{{ version }}.tar.gz
-  sha256: 571688ee585a38fdc028e781606e10cca1b90fc65c812d1d6f4cf22b1bcdb01b
+  url: https://files.pythonhosted.org/packages/source/l/lsst-utils/lsst_utils-{{ version }}.tar.gz
+  sha256: 2010180e5776bece812707c4f470796213ed2d31839195e747e7545d6c5fd3c2
 
 build:
   noarch: python
